@@ -1,0 +1,16 @@
+"""
+Thresholds used by graph/policy.py to decide what happens to a ticket.
+"""
+
+INTENT_CONFIDENCE_THRESHOLD = 0.40
+INTENT_CONFIDENCE_SEVERE_THRESHOLD = 0.20
+RETRIEVAL_SCORE_THRESHOLD = 0.60
+RETRIEVAL_SCORE_SEVERE_THRESHOLD = 0.35
+
+ALWAYS_PAUSE_INTENTS = {
+    "Refund & Return",
+    "Payment Issue",
+}
+
+HIGH_PRIORITY_VALUE = "High"
+NEGATIVE_SENTIMENT_VALUE = "NEGATIVE"

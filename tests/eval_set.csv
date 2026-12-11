@@ -1,0 +1,50 @@
+ticket_text,expected_category,expected_priority,should_escalate
+"cant login to my account, it keeps saying wrong password but i just reset it yesterday. wanted to track my sneakers order",Account & Login,Medium,False
+OTP not coming on my phone number so i cant sign in. need to check status of my kurta order,Account & Login,Medium,False
+how do i change the email on my account? old one is not in use anymore,Account & Login,Low,False
+"my account got locked after too many tries and now i cant see my order of running shoes!! need it fixed NOW, delivery is tomorrow",Account & Login,High,True
+someone logged into my account and ordered 2 jackets i didnt buy. please help urgent,Account & Login,High,True
+"login with google not working, says account doesnt exist but i have ordered jeans from u before",Account & Login,Medium,True
+how to delete my account and saved addresses,Account & Login,Low,False
+app keeps crashing when i click place order for my hoodie. tried 5 times,App & Website Issue,High,True
+size chart on website not loading for the formal shoes page,App & Website Issue,Low,False
+"the app shows my cart empty after i added 3 tshirts, where did they go",App & Website Issue,Medium,False
+"website freezes at payment page every time i try buying sandals, this is so frustrating",App & Website Issue,High,True
+"filter by size 9 doesnt work in the shoes section, shows all sizes",App & Website Issue,Low,False
+coupon code for leggings sale wont apply on app but works on website??,App & Website Issue,Medium,True
+"product photos are blurry on android app, cant see the fabric of the dress properly",App & Website Issue,Low,False
+"my order of winter jacket was supposed to come 3 days ago, still showing in transit",Delivery Issue,Medium,False
+tracking says delivered but i never got my sports shoes package!!! this is ridiculous,Delivery Issue,High,True
+when will my saree order be delivered? its been 6 days,Delivery Issue,Low,False
+"courier guy left my parcel of jeans with neighbour w/o telling me, can u change delivery instructions for next time",Delivery Issue,Low,False
+i need the wedding lehenga by friday and its still not shipped. if it doesnt come i will cancel and want compensation,Delivery Issue,High,True
+"package arrived with torn outer box, havent opened it yet. shoes inside ok? not sure what to do",Delivery Issue,Medium,True
+"can i change delivery address for my order of boots, not shipped yet",Delivery Issue,Medium,False
+"i was charged twice for my t-shirt order, see two debits in my bank statement",Payment Issue,High,True
+money deducted but order not placed for my loafers. no confirmation mail,Payment Issue,High,True
+does COD available for pincode 560001 for shirts?,Payment Issue,Low,True
+my card got declined but amount cut from account for the dress i tried to buy,Payment Issue,High,True
+"emi option not showing for my sneakers order of 6500, why",Payment Issue,Low,True
+"coupon discount was not applied in final payment for my jeans, i paid full price",Payment Issue,Medium,True
+"upi payment pending since 2 hrs for my hoodie, should i pay again?",Payment Issue,Medium,True
+"the shoes i got are too tight, ordered size 8 same as my other pair. want to exchange for size 9",Refund & Return,Medium,True
+"received wrong size kurta, ordered M got S. want refund",Refund & Return,Medium,True
+how many days do i have to return a t-shirt?,Refund & Return,Low,True
+i returned my sandals 10 days ago and still no refund!! this is fraud. give my money back now,Refund & Return,High,True
+the sole of the shoes came off after just 2 wears. i want full refund,Refund & Return,High,True
+"want to exchange my blue shirt for a black one same size, possible?",Refund & Return,Low,True
+pickup for my return was supposed to be yesterday but nobody came,Refund & Return,Medium,True
+"the fabric of the dress is very thin and cheap, nothing like the photos. disappointed",Product Issue,Medium,False
+"left shoe is different size from the right one, 8 vs 9?? wtf",Product Issue,High,True
+stitching on the jeans coming apart at the seam after first wash,Product Issue,Medium,False
+"received sneakers with scuff marks and dirt on them, looks like used",Product Issue,High,True
+"tshirt color faded after one wash, is this normal",Product Issue,Low,False
+size chart says L is 40 inch chest but the shirt i got fits like a medium. confused,Product Issue,Medium,True
+zipper on the jacket is stuck,Product Issue,Low,True
+listing says black running shoes but photo shows navy. which is it?,Seller & Product Listing,Low,False
+"seller sent red kurti but listing was for maroon, color totally different",Seller & Product Listing,Medium,True
+"the listing says pure cotton but tag says 100% polyester. this is false advertising, i will report u",Seller & Product Listing,High,True
+is the leather boot listing genuine leather or faux? description doesnt say,Seller & Product Listing,Low,False
+size 10 is shown in stock for the sneakers but when i order it says unavailable,Seller & Product Listing,Low,False
+"seller is not responding to my message about the wrong brand shoes they sent. looks fake, not original",Seller & Product Listing,High,True
+"product title says womens but the description says unisex, which size should i order for jeans?",Seller & Product Listing,Low,True

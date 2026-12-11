@@ -1,0 +1,24 @@
+Run 1:
+  intent: Delivery Issue
+  priority: Medium
+  sentiment: NEGATIVE
+  escalated: True
+  routing_decision: None
+  escalation_reason: Grounding check failed: the drafted response contains claims not supported by the retrieved FAQ text
+
+Run 2:
+  intent: Delivery Issue
+  priority: Medium
+  sentiment: NEGATIVE
+  escalated: False
+  routing_decision: auto_send
+  escalation_reason: No escalation rule triggered
+
+Run 3:
+  intent: Delivery Issue
+  priority: Medium
+  sentiment: NEGATIVE
+  escalated: True
+  routing_decision: None
+  escalation_reason: Grounding check failed: the drafted response contains claims not supported by the retrieved FAQ text
+
